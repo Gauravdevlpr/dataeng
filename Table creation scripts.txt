@@ -5,7 +5,7 @@ https://www.kaggle.com/datasets/harshitshankhdhar/imdb-dataset-of-top-1000-movie
 
 
 drop table if exists imdb_top_movies;
-create table if not exists imdb_top_movies
+create table if not exists imdb_top_movies_new
 (
 	Poster_Link		varchar(4000),
 	Series_Title	varchar(1000),
